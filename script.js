@@ -18,11 +18,6 @@
     // Seconds to hold on the video's last frame (names on the card) before the invitation appears.
     cardHold: 1.8,
 
-    /* ── Engagement venue photos ──
-       Put the pictures in assets/images/venue/ and list them here, e.g.
-       ['assets/images/venue/1.jpg', 'assets/images/venue/2.jpg']. The section stays hidden while empty. */
-    venuePhotos: [],
-
     /* ── ENGAGEMENT ── 28 Jan 2027, 10:30 AM IST */
     eventStart: '2027-01-28T10:30:00+05:30',
     calendar: {
@@ -261,20 +256,6 @@
   addEventListener('load', fitBoxes);
   let fitT = 0;
   addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(fitBoxes, 150); });
-
-  /* ───────────── engagement venue photos ───────────── */
-  if (CONFIG.venuePhotos.length) {
-    CONFIG.venuePhotos.forEach((src, i) => {
-      const img = d.createElement('img');
-      img.src = src; img.loading = 'lazy'; img.alt = 'Engagement venue, photo ' + (i + 1);
-      $('venueGrid').appendChild(img);
-    });
-    $('venue-photos').hidden = false;
-    const dot = d.createElement('a');
-    dot.href = '#venue-photos'; dot.setAttribute('aria-label', 'Venue photos');
-    const after = d.querySelector('.dots a[href="#engagement"]');
-    if (after) after.after(dot);
-  }
 
   /* ───────────── venue links ───────────── */
   d.querySelectorAll('a[data-map]').forEach(a => {

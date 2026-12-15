@@ -6,8 +6,7 @@ Static site (HTML/CSS/JS). Upload this folder to any static host (Netlify, Verce
 - Wedding: Saturday 20 February 2027, 3:30 PM, Girideepam Convention Centre, Nalanchira, Trivandrum; reception 6:00-8:30 PM
 
 ## Venue photos
-Copy them into `assets/images/venue/`, then list them in `CONFIG.venuePhotos` in `script.js`.
-The photo page stays hidden until then.
+`assets/images/venue/vijaya.webp` (engagement) and `girideepam.webp` (wedding). Replace a file to change its photo.
 
-## After deploying
-In `index.html`, give `og:image` and `twitter:image` the full web address so WhatsApp shows the preview.
+## Web address
+Set to https://joel-keziah.vercel.app/ in `index.html` (canonical, og:url, og:image, twitter:image).

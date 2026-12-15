@@ -374,12 +374,9 @@ body.locked .dots{display:none}
 .rec--wed .rec__place{margin-bottom:2cqw}
 .nogift{font:italic 500 calc(max(.85rem,3.8cqw)*var(--fit,1))/1.2 var(--serif);color:var(--cream);margin-bottom:2.6cqw}
 .from{font:400 clamp(2rem,8.6vw,2.9rem)/1.35 var(--script);color:var(--gold-l);margin-top:.5rem}
-.page--venue[hidden]{display:none}
-.venue{width:min(90%,540px);text-align:center;color:var(--cream)}
-.venue__over{font:500 .64rem/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold-l)}
-.venue h2{font:500 clamp(1.4rem,6vw,2rem)/1.3 var(--serif);margin:.8rem 0 1.4rem;text-wrap:balance}
-.venue__grid{display:grid;gap:1rem}
-.venue__grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border:6px solid var(--ivory);box-shadow:0 12px 24px rgba(0,0,0,.45)}
+.art .eng__in img.venue-shot,.art .wcer__in img.venue-shot{width:calc(100%*var(--fit,1));height:auto;aspect-ratio:16/9;object-fit:cover;flex:none;border:2px solid var(--gold-l);margin:calc(.4cqw*var(--fit,1)) 0 calc(3cqw*var(--fit,1));box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.eng__in .orn ~ .orn,.wcer__in .orn ~ .orn{display:none}
+.eng__in .eng__place{margin-bottom:calc(2.4cqw*var(--fit,1))}
 .seal__mono{scale:.76}
 .couple .n + .s{margin-top:.55rem}
 .wed .date span:last-child{white-space:nowrap;letter-spacing:.1em}
@@ -396,3 +393,6 @@ body.locked .dots{display:none}
   .card__paper{box-shadow:0 12px 24px rgba(0,0,0,.4)}
   body::before{will-change:auto}
 }
+/* use more of each frame so the venue photo shows larger */
+.eng__in{left:16%;right:16%;top:15.5%;bottom:17%}
+.wcer__in{left:13%;right:13%;top:10.5%;bottom:10.5%}
