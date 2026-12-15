@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Joel &amp; Keziah — Engagement &amp; Wedding Invitation</title>
-<meta name="description" content="Joel K Jacob &amp; Keziah Siby — Engagement on Thursday, 28 January 2027, 10:30 AM at Vijaya International Convention Centre, Thiruvalla · Wedding on Saturday, 20 February 2027, 3:30 PM at Girideepam Convention Centre, Nalanchira, Trivandrum.">
+<title>Joel &amp; Keziah — Wedding Invitation</title>
+<meta name="description" content="Joel K Jacob &amp; Keziah Siby — Wedding on Saturday, 20 February 2027, 3:30 PM at Girideepam Convention Centre, Nalanchira, Trivandrum.">
 <meta name="theme-color" content="#2a0a0e">
 
 <link rel="canonical" href="https://joel-keziah.vercel.app/">
 <meta property="og:url" content="https://joel-keziah.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Joel &amp; Keziah">
-<meta property="og:title" content="Joel &amp; Keziah — Engagement &amp; Wedding Invitation">
-<meta property="og:description" content="Joel K Jacob &amp; Keziah Siby — Engagement on Thursday, 28 January 2027, 10:30 AM at Vijaya International Convention Centre, Thiruvalla · Wedding on Saturday, 20 February 2027, 3:30 PM at Girideepam Convention Centre, Nalanchira, Trivandrum.">
+<meta property="og:title" content="Joel &amp; Keziah — Wedding Invitation">
+<meta property="og:description" content="Joel K Jacob &amp; Keziah Siby — Wedding on Saturday, 20 February 2027, 3:30 PM at Girideepam Convention Centre, Nalanchira, Trivandrum.">
 <meta property="og:image" content="https://joel-keziah.vercel.app/assets/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -51,8 +51,8 @@
       <p class="ic__amp">&amp;</p>
       <p class="ic__n">Keziah</p>
       <div class="ic__rule"></div>
-      <p class="ic__ev"><span>Engagement</span> 28 · 01 · 2027</p>
-      <p class="ic__ev"><span>Wedding</span> 20 · 02 · 2027</p>
+      <!-- ENGAGEMENT (hidden): <p class="ic__ev"><span>Engagement</span> 28 · 01 · 2027</p> -->
+      <p class="ic__ev"><span>Wedding &amp; Reception</span> 20 · 02 · 2027</p>
     </div>
   </div>
 
@@ -72,9 +72,9 @@
 
   <div class="intro__ui" id="introUi">
     <div class="intro__top">
-      <p class="intro__sub">Engagement &amp; Wedding</p>
+      <p class="intro__sub">Wedding &amp; Reception</p>
       <p class="intro__names"><span>Joel</span> <i>&amp;</i> <span>Keziah</span></p>
-      <p class="intro__dates">28 · 01 · 2027 <b>&amp;</b> 20 · 02 · 2027</p>
+      <p class="intro__dates">20 · 02 · 2027</p>
     </div>
     <div class="intro__bottom">
       <button id="openBtn" class="btn" type="button">Open Invitation</button>
@@ -95,14 +95,14 @@
         <div class="card__emboss"></div>
         <div class="card__body">
           <p class="verse r" style="--d:.7s">“The LORD hath done great things for us; whereof we are glad.”<span>Psalm 126:3</span></p>
-          <p class="req r" style="--d:1.05s">With immense joy and gratitude to God, we invite you to the engagement of</p>
+          <p class="req r" style="--d:1.05s">With immense joy and gratitude to God, we invite you to the wedding of</p>
           <h1 id="names" class="couple r" style="--d:1.3s">
             <span class="n">Joel</span><span class="s">K Jacob</span>
             <span class="amp">&amp;</span>
             <span class="n">Keziah</span><span class="s">Siby</span>
           </h1>
           <div class="sep r" style="--d:1.8s" aria-hidden="true"></div>
-          <p class="date r" style="--d:2s"><span>Thursday,</span> <span>28 January 2027</span></p>
+          <p class="date r" style="--d:2s"><span>Saturday,</span> <span>20 February 2027</span></p>
         </div>
       </article>
       <!-- envelope pocket + wax seal (front layer, in front of the card's lower edge) -->
@@ -121,9 +121,10 @@
       <div class="art">
         <picture><img src="assets/images/save-the-date.webp" alt="" width="941" height="1672" loading="lazy" decoding="async"></picture>
         <div class="std__paper">
-          <h2 id="std-title" class="std__label r" style="--d:.5s">Save the Dates</h2>
+          <h2 id="std-title" class="std__label r" style="--d:.5s">Save the Date</h2>
           <div class="std__rule r" style="--d:.6s" aria-hidden="true"></div>
-          <a class="std__ev r" style="--d:.8s" href="#engagement">
+          <!-- ENGAGEMENT (hidden):
+          <a class="std__ev r" style="- -d:.8s" href="#engagement">
             <span class="std__d">28</span>
             <span class="std__info">
               <span class="std__what">Engagement</span>
@@ -131,21 +132,31 @@
               <span class="std__wd">Thursday</span>
             </span>
           </a>
-          <div class="std__mid r" style="--d:.95s" aria-hidden="true"></div>
+          <div class="std__mid r" style="- -d:.95s" aria-hidden="true"></div>
+          -->
           <a class="std__ev r" style="--d:1.1s" href="#wedding">
             <span class="std__d">20</span>
             <span class="std__info">
               <span class="std__what">Wedding</span>
               <span class="std__md">February <span class="wy is-set" data-wy>2027</span></span>
-              <span class="std__wd">Saturday</span>
+              <span class="std__wd">3:30 PM</span>
             </span>
           </a>
-          <p class="std__names r" style="--d:1.35s">Joel <i>&amp;</i> Keziah</p>
+          <div class="std__mid r" style="--d:1.2s" aria-hidden="true"></div>
+          <a class="std__ev r" style="--d:1.3s" href="#wedding-reception">
+            <span class="std__d">20</span>
+            <span class="std__info">
+              <span class="std__what">Reception</span>
+              <span class="std__md">February <span>2027</span></span>
+              <span class="std__wd">6:00 – 8:30 PM</span>
+            </span>
+          </a>
+          <p class="std__names r" style="--d:1.5s">Joel <i>&amp;</i> Keziah</p>
         </div>
       </div>
       <div class="std__count r" style="--d:1.8s">
-        <p class="cd__for" id="cdFor">Until the Engagement</p>
-        <div class="cd" id="countdown" role="timer" aria-label="Time remaining until the engagement, 28 January 2027, 10:30 AM IST">
+        <p class="cd__for" id="cdFor">Until the Wedding</p>
+        <div class="cd" id="countdown" role="timer" aria-label="Time remaining until the wedding, 20 February 2027, 3:30 PM IST">
           <div><b id="cdD">--</b><span>Days</span></div>
           <div><b id="cdH">--</b><span>Hours</span></div>
           <div><b id="cdM">--</b><span>Mins</span></div>
@@ -155,7 +166,7 @@
         <div class="cal">
           <p class="cal__lab">Add to Calendar</p>
           <div class="cal__btns">
-            <button id="cal" class="btn btn--quiet" type="button" aria-label="Add the engagement to your calendar">Engagement</button>
+            <!-- ENGAGEMENT (hidden): <button id="cal" class="btn btn- -quiet" type="button" aria-label="Add the engagement to your calendar">Engagement</button> -->
             <!-- shown automatically once CONFIG.wedding.year is confirmed in script.js -->
             <button id="calWed" class="btn btn--quiet" type="button" aria-label="Add the wedding to your calendar" hidden>Wedding</button>
           </div>
@@ -165,27 +176,29 @@
   </section>
 
   <!-- ═════════════ 04 · ENGAGEMENT CEREMONY ═════════════ -->
-  <section class="page page--eng" id="engagement" aria-labelledby="eng-title">
+  <!-- ENGAGEMENT CEREMONY PAGE (hidden):
+<section class="page page- -eng" id="engagement" aria-labelledby="eng-title">
     <div class="eng r">
       <div class="eng__mat" aria-hidden="true"></div>
       <div class="art">
         <picture><img src="assets/images/event-frame.webp" alt="" width="1024" height="1536" loading="lazy" decoding="async"></picture>
         <div class="eng__in">
-          <h2 id="eng-title" class="r" style="--d:.5s">The Engagement<br>Ceremony</h2>
-          <div class="orn r" style="--d:.65s" aria-hidden="true"></div>
-          <p class="eng__dow r" style="--d:.8s">Thursday</p>
-          <p class="eng__date r" style="--d:.95s">28 January 2027</p>
-          <p class="eng__time r" style="--d:1.15s">10:30 AM</p>
-          <div class="orn r" style="--d:1.3s" aria-hidden="true"></div>
-          <p class="eng__venue r" style="--d:1.45s">Vijaya International<br>Convention Centre</p>
-          <p class="eng__place r" style="--d:1.55s">Thiruvalla, Kerala</p>
-          <img class="venue-shot r" style="--d:1.6s" src="assets/images/venue/vijaya.webp" alt="Vijaya International Convention Centre, Thiruvalla" width="720" height="405" loading="lazy" decoding="async">
-          <a class="btn btn--gold r" style="--d:1.75s" data-map="engagement" target="_blank" rel="noopener"
+          <h2 id="eng-title" class="r" style="- -d:.5s">The Engagement<br>Ceremony</h2>
+          <div class="orn r" style="- -d:.65s" aria-hidden="true"></div>
+          <p class="eng__dow r" style="- -d:.8s">Thursday</p>
+          <p class="eng__date r" style="- -d:.95s">28 January 2027</p>
+          <p class="eng__time r" style="- -d:1.15s">10:30 AM</p>
+          <div class="orn r" style="- -d:1.3s" aria-hidden="true"></div>
+          <p class="eng__venue r" style="- -d:1.45s">Vijaya International<br>Convention Centre</p>
+          <p class="eng__place r" style="- -d:1.55s">Thiruvalla, Kerala</p>
+          <img class="venue-shot r" style="- -d:1.6s" src="assets/images/venue/vijaya.webp" alt="Vijaya International Convention Centre, Thiruvalla" width="720" height="405" loading="lazy" decoding="async">
+          <a class="btn btn- -gold r" style="- -d:1.75s" data-map="engagement" target="_blank" rel="noopener"
              href="https://www.google.com/maps/search/?api=1&amp;query=Vijaya+International+Convention+Centre+Thiruvalla">View Location</a>
         </div>
       </div>
     </div>
   </section>
+  -->
 
   <!-- ═════════════════════════════════════════════════════════════
        WEDDING — second celebration (W1 invitation · W2 ceremony
@@ -281,7 +294,7 @@
       <div class="sep r" style="--d:.65s" aria-hidden="true"></div>
       <p class="close__names r" style="--d:.75s">Joel <i>&amp;</i> Keziah</p>
       <dl class="close__dates r" style="--d:.9s">
-        <div><dt>Engagement</dt><dd class="close__date">28 <b>·</b> 01 <b>·</b> 2027</dd></div>
+        <!-- ENGAGEMENT (hidden): <div><dt>Engagement</dt><dd class="close__date">28 <b>·</b> 01 <b>·</b> 2027</dd></div> -->
         <div><dt>Wedding</dt><dd class="close__date">20 <b>·</b> 02<span data-wy-tail> <b>·</b> 2027</span></dd></div>
       </dl>
       <nav class="tools r" style="--d:1.05s" aria-label="Invitation actions">
@@ -303,7 +316,7 @@
 <nav class="dots" aria-label="Invitation pages">
   <a href="#invitation" aria-label="Invitation"></a>
   <a href="#save-the-date" aria-label="Save the dates"></a>
-  <a href="#engagement" aria-label="Engagement ceremony"></a>
+  <!-- ENGAGEMENT (hidden): <a href="#engagement" aria-label="Engagement ceremony"></a> -->
   <a class="dots__gap" href="#wedding" aria-label="Wedding invitation"></a>
   <a href="#wedding-ceremony" aria-label="Wedding ceremony"></a>
   <a href="#wedding-reception" aria-label="Wedding reception"></a>

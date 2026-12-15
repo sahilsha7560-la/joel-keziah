@@ -131,7 +131,6 @@
   }
   const weddingDateText = 'Saturday, 20 February' + (weddingYear ? ' ' + weddingYear : '');
   const shareText = 'You are warmly invited to celebrate Joel & Keziah.\n' +
-    'Engagement — Thursday, 28 January 2027, 10:30 AM, Vijaya International Convention Centre, Thiruvalla.\n' +
     'Wedding — ' + weddingDateText + ', 3:30 PM, Girideepam Convention Centre, Nalanchira, Trivandrum (reception 6:00 to 8:30 PM).';
   if (video) {   // remember early failures (missing file etc.) so Open can fall back instantly
     const mark = () => { videoBroken = true; };
@@ -265,7 +264,7 @@
 
   /* ───────────── 03 · countdown to the next celebration (timezone-aware) ───────────── */
   const events = [
-    { name: 'the Engagement', at: Date.parse(CONFIG.eventStart), when: '28 January 2027, 10:30 AM IST' },
+    // ENGAGEMENT (hidden): { name: 'the Engagement', at: Date.parse(CONFIG.eventStart), when: '28 January 2027, 10:30 AM IST' },
     { name: 'the Wedding', at: weddingStart, when: weddingDateText + ', 3:30 PM IST' }
   ].filter(e => !isNaN(e.at));
   const cd = { D: $('cdD'), H: $('cdH'), M: $('cdM'), S: $('cdS'), box: $('countdown'), done: $('cdDone'), label: $('cdFor') };
@@ -327,11 +326,13 @@
     setTimeout(() => URL.revokeObjectURL(a.href), 1500);
   }
   // Engagement: 10:30 AM IST = 05:00 UTC
+  /* ENGAGEMENT calendar button (hidden)
   $('cal').addEventListener('click', () => downloadIcs({
     uid: 'engagement-20270128', start: Date.parse(CONFIG.eventStart), ...CONFIG.calendar,
     file: 'joel-keziah-engagement.ics'
   }));
   // Holy Matrimony: separate event, offered only once the year is confirmed
+  */
   const calWed = $('calWed');
   if (calWed && weddingYear) {
     calWed.hidden = false;
@@ -346,7 +347,7 @@
     const url = siteUrl();
     const touch = matchMedia('(pointer: coarse)').matches;
     if (touch && navigator.share) {             // phones: native sheet (WhatsApp included)
-      try { await navigator.share({ title: 'Joel & Keziah — Engagement & Wedding Invitation', text: shareText, url }); return; }
+      try { await navigator.share({ title: 'Joel & Keziah — Wedding Invitation', text: shareText, url }); return; }
       catch (e) { if (e && e.name === 'AbortError') return; }
     }
     window.open('https://wa.me/?text=' + encodeURIComponent(shareText + '\n' + url), '_blank', 'noopener');
